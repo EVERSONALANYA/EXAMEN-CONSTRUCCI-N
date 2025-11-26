@@ -1,0 +1,15 @@
+C:\Users\ASUS\Desktop\MediReserve\MediReserve.Infrastructure\obj\Debug\net8.0\MediReserve.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\MediReserve\MediReserve.Infrastructure\obj\Debug\net8.0\MediReserve.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\MediReserve\MediReserve.Infrastructure\obj\Debug\net8.0\MediReserve.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\MediReserve\MediReserve.Infrastructure\obj\Debug\net8.0\MediReserve.Infrastructure.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\MediReserve\MediReserve.Infrastructure\obj\Debug\net8.0\MediReserve.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\MediReserve\MediReserve.Infrastructure\bin\Debug\net8.0\MediReserve.Infrastructure.deps.json
+C:\Users\ASUS\Desktop\MediReserve\MediReserve.Infrastructure\bin\Debug\net8.0\MediReserve.Infrastructure.dll
+C:\Users\ASUS\Desktop\MediReserve\MediReserve.Infrastructure\bin\Debug\net8.0\MediReserve.Infrastructure.pdb
+C:\Users\ASUS\Desktop\MediReserve\MediReserve.Infrastructure\bin\Debug\net8.0\MediReserve.Domain.dll
+C:\Users\ASUS\Desktop\MediReserve\MediReserve.Infrastructure\bin\Debug\net8.0\MediReserve.Domain.pdb
+C:\Users\ASUS\Desktop\MediReserve\MediReserve.Infrastructure\obj\Debug\net8.0\MediRese.6AF6CDB2.Up2Date
+C:\Users\ASUS\Desktop\MediReserve\MediReserve.Infrastructure\obj\Debug\net8.0\MediReserve.Infrastructure.dll
+C:\Users\ASUS\Desktop\MediReserve\MediReserve.Infrastructure\obj\Debug\net8.0\refint\MediReserve.Infrastructure.dll
+C:\Users\ASUS\Desktop\MediReserve\MediReserve.Infrastructure\obj\Debug\net8.0\MediReserve.Infrastructure.pdb
+C:\Users\ASUS\Desktop\MediReserve\MediReserve.Infrastructure\obj\Debug\net8.0\ref\MediReserve.Infrastructure.dll
